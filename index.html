@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Canavar — a lightweight League of Legends companion</title>
+<meta property="og:title" content="Canavar: a lightweight League of Legends companion">
+<meta property="og:description" content="Free helper for League of Legends. Windows and Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yulewiz.github.io/canavar/">
+<meta property="og:image" content="https://yulewiz.github.io/canavar/film/canavar-kart.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Canavar is a free, lightweight desktop companion for League of Legends (Windows and macOS): champion select suggestions, rune and item set import, an informational in-game overlay, and a static pre-game comp guide for Teamfight Tactics.">
 <style>
   :root { --bg:#0d1117; --panel:#151b26; --line:#263042; --text:#e8e3d6; --muted:#9aa4b5; --gold:#e0b45a; }
@@ -21,12 +27,20 @@
   .legal { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; }
   code { background: #1d2534; padding: 1px 6px; border-radius: 4px; }
   a { color: var(--gold); }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #000; }
+  .film { margin: 26px 0 0; }
+  .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 18px 0 0; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; background: var(--gold); color: #14100a; font-weight: 650; text-decoration: none; }
+  .btn:hover, .btn:focus-visible { background: #f0c97a; }
 </style>
 </head>
 <body>
 <main>
   <h1>CANAVAR</h1>
   <p class="lead">A free, lightweight desktop companion for League of Legends (Windows and macOS). Built for a small group of Turkish players who wanted something faster and simpler than the big overlay apps.</p>
+
+  <div class="film"><video controls playsinline preload="none" poster="film/canavar-afis.jpg" src="film/canavar-en.mp4" aria-label="Canavar short film, 43 seconds, Turkish speech with English subtitles"></video></div>
+  <p class="get"><a class="btn" href="https://github.com/yulewiz/canavar/releases/latest">Download for Windows or Mac</a> <a href="#turkce">Türkçe</a></p>
 
   <h2>What it does</h2>
   <div class="card">
@@ -73,7 +87,9 @@
     <p>Canavar has no accounts and no server. All data stays on the user's computer. The only network requests are to Riot's APIs, Data Dragon / Community Dragon, Riot's public patch notes page, and the public statistics endpoints of u.gg, op.gg, deeplol, Blitz and MetaTFT listed above (champion ID, role, patch or comp ID only), plus, if the user enables it, a version check against the project's GitHub releases. API keys are stored locally and are never included in shared files.</p>
   </div>
 
-  <h2>Türkçe</h2>
+  <h2 id="turkce">Türkçe</h2>
+  <div class="film" lang="tr"><video controls playsinline preload="none" poster="film/canavar-afis.jpg" src="film/canavar-tr.mp4" aria-label="Canavar kısa filmi, 43 saniye, Türkçe altyazılı"></video></div>
+  <p class="get" lang="tr"><a class="btn" href="https://github.com/yulewiz/canavar/releases/latest">Windows veya Mac için indir</a></p>
   <div class="card">
     <p>Canavar, League of Legends için ücretsiz ve hafif bir masaüstü yardımcısıdır (Windows ve macOS): seçim ekranında şampiyon ve ban önerileri, otomatik rün ve eşya seti aktarımı, oyunda bilgi veren küçük kutular (objektif süreleri, koridor karşılaştırması, takım savaşı gücü, sıradaki eşya), oyun başladıktan sonra rakiplerin rütbesi ve şampiyon ustalığı, ARAM ve ARAM: Şamata (Mayhem) seçim ekranında şampiyon kademeleri, Şamata güçlendirmeleri için kademe (kazanma oranı gösterilmez), kendi maç geçmişinden alışkanlıklar ve Taktik Savaşları (TFT) için oyun öncesi hazırlanmış sabit bir comp rehberi (varsayılan olarak oyundan hiçbir şey okunmaz; dükkân, güçlendirme, özellik listesi, eşya tezgâhı ve oyuncu listesi okuma özellikleri kapalı gelir ve ayrı ayrı açılır) ve oyun sonrası kendi TFT maçlarının incelemesi. Oyunun belleğine dokunmaz; oyun bilgisini sadece Riot'un resmi yerel API'lerinden alır. Toplu istatistikler u.gg, op.gg, deeplol, Blitz ve MetaTFT'den okunur; bu sitelere oyuncu verisi gönderilmez. Hesap ya da sunucu yoktur, tüm veriler bilgisayarında kalır.</p>
   </div>
